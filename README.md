@@ -68,9 +68,9 @@ I don't just use AI — I build agents, and I teach coding agents how to work pr
 
 ## 📊 My GitHub in numbers
 
-![Awais's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=AwaisSabit&show_icons=true&theme=tokyonight&count_private=false)
+![Awais's GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=AwaisSabit&show_icons=true&theme=tokyonight&count_private=false)
 
-![Top languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AwaisSabit&layout=compact&theme=tokyonight)
+![Top languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AwaisSabit&layout=compact&theme=tokyonight)
 
 ![GitHub streak](https://streak-stats.demolab.com/?user=AwaisSabit&theme=tokyonight)
 
