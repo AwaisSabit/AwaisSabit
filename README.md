@@ -1,8 +1,8 @@
 # Hi, I'm Awais Sabit 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9BFF&center=true&vCenter=true&width=650&lines=Python+Developer;Django+%26+Machine+Learning;Tech+Instructor+%26+Trainer;Build+it.+Deploy+it.+Then+teach+it.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9BFF&center=true&vCenter=true&width=650&lines=AI+Engineer;Python+Developer;Django+%26+Machine+Learning;AI+Agent+Builder;Tech+Instructor+%26+Trainer;Build+it.+Deploy+it.+Then+teach+it.)](https://git.io/typing-svg)
 
-**Python Developer and Tech Instructor — Developer by craft, Teacher by impact.**
+**AI Engineer, Python Developer and Tech Instructor — Developer by craft, Teacher by impact.**
 
 I build real software and then I teach people how to build it. My day job is code: Django apps, machine learning tools, and automation that saves people hours. My other job is the classroom: I train students in Python, Django, Arduino and robotics, and I run a YouTube channel where I break down the road to high-income tech skills. I like building tools that solve real problems — the kind you only find by running something yourself.
 
@@ -30,7 +30,23 @@ I build real software and then I teach people how to build it. My day job is cod
 | [Lahore House Price Predictor](https://github.com/AwaisSabit/lahore-house-price-predictor) | House prices from 12,781 real Zameen.com listings, honest held-out metrics |
 | [NamazTimes](https://github.com/AwaisSabit/namaz-times-flask) | Prayer times from real solar maths — Qibla, Hijri, printable timetables |
 
-I build **two finished projects a day** across Django, Flask, FastAPI, Python CLI, machine learning and Streamlit — every one tested, documented with honest limits, and pushed in the open. **40+ public projects** and counting, no half-done demos.
+I build **two finished projects plus one AI agent a day** across Django, Flask, FastAPI, Python CLI, machine learning and Streamlit — every one tested, documented with honest limits, and pushed in the open. **40+ public projects** and counting, no half-done demos.
+
+
+## 🤖 Agentic AI & Agent Skills
+
+I don't just use AI — I build agents, and I teach coding agents how to work properly.
+
+- **Daily AI agent builds** — one working agent every day with a real framework: tools it can call, memory and state, tests included. Research, SQL, document Q&A, code review, multi-agent crews.
+- **Frameworks I rotate:** LangChain · LangGraph · CrewAI · AutoGen · LlamaIndex · PydanticAI
+- **[Agent Skills](https://github.com/AwaisSabit/agent-skills)** ⭐ — my open-source library of **19 reusable skills for AI coding agents** (code review, debugging, test writing, security audit, refactoring, performance…), each independent with references, runnable examples and validation. v1.2.0.
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logoColor=white)
+![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=for-the-badge&logoColor=white)
+![PydanticAI](https://img.shields.io/badge/PydanticAI-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
 ## 🛠️ Tech I work with
 
@@ -52,16 +68,19 @@ I build **two finished projects a day** across Django, Flask, FastAPI, Python CL
 
 ## 📊 My GitHub in numbers
 
-![Awais's GitHub stats](https://github-readme-stats.vercel.app/api?username=AwaisSabit&show_icons=true&theme=tokyonight&count_private=false)
+![Awais's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=AwaisSabit&show_icons=true&theme=tokyonight&count_private=false)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AwaisSabit&layout=compact&theme=tokyonight)
+![Top languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AwaisSabit&layout=compact&theme=tokyonight)
 
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=AwaisSabit&theme=tokyonight)
+![GitHub streak](https://streak-stats.demolab.com/?user=AwaisSabit&theme=tokyonight)
+
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AwaisSabit&theme=tokyo-night)
 
 ## 🌱 What I'm working on now
 
 - **3D MRI brain tumour segmentation** — research with U-Net and MONAI, four-channel MRI for glioma and meningioma
 - **Engineer to Founder** — building my own startup while I keep building and teaching
+- **Agentic AI** — one agent a day with LangChain, LangGraph, CrewAI and friends, plus growing my 19 Agent Skills
 - **Teaching** — Python, Django and AI, one project at a time, in the open
 
 ## 📫 Reach me
