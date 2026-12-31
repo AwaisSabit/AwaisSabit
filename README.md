@@ -86,7 +86,7 @@ I don't just use AI — I build agents, and I teach coding agents how to work pr
 ## 📫 Reach me
 
 - 📧 **awaissabit@gmail.com**
-- 🌐 [My portfolio](https://awaissabit.github.io/awaisportfolio.github.io/)
+- 🌐 [My portfolio](https://awaissabit.github.io/)
 
 ---
 
